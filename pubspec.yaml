@@ -1,0 +1,80 @@
+name: nukkitok
+description: TikTok-style vertical swipe app for FANZA official sample videos.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  video_player: ^2.9.2
+  http: ^1.2.2
+  url_launcher: ^6.3.1
+  share_plus: ^10.1.2
+  lottie: ^3.1.3
+  intl: ^0.19.0
+  fluttertoast: ^8.2.8
+  path_provider: ^2.1.5
+  flutter_native_splash: ^2.4.4
+  flutter_secure_storage: ^9.2.4
+  local_auth: ^2.3.0
+  crypto: ^3.0.6
+  firebase_core: ^4.9.0
+  firebase_analytics: ^12.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.13
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  image_path: assets/images/app_logo.png
+  adaptive_icon_background: '#0D0D0D'
+  adaptive_icon_foreground: assets/images/app_icon_foreground.png
+
+flutter_native_splash:
+  color: '#0D0D0D'
+  image: assets/images/splash_logo.png
+  android_gravity: center
+  android_12:
+    color: '#0D0D0D'
+    image: assets/images/splash_logo.png
+    icon_background_color: '#0D0D0D'
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/lottie/
+    - assets/images/app_logo.png
+    - assets/images/splash_logo.png
+    - assets/images/app_icon_foreground.png
+  fonts:
+    - family: Satoshi
+      fonts:
+        - asset: assets/fonts/Satoshi-Regular.otf
+          weight: 400
+        - asset: assets/fonts/Satoshi-Medium.otf
+          weight: 500
+        - asset: assets/fonts/Satoshi-Bold.otf
+          weight: 700
+        - asset: assets/fonts/Satoshi-Black.otf
+          weight: 900
+    - family: NotoSansJP
+      fonts:
+        - asset: assets/fonts/NotoSansJP-Regular.otf
+          weight: 400
+        - asset: assets/fonts/NotoSansJP-Medium.otf
+          weight: 500
+        - asset: assets/fonts/NotoSansJP-Bold.otf
+          weight: 700
+        - asset: assets/fonts/NotoSansJP-Black.otf
+          weight: 900
